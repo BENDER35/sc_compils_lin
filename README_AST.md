@@ -1,0 +1,58 @@
+# sc_compils_lin
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación en castellán, inglés y bable/asturianu.
+
+## Descripción
+
+Instalador de compiladores cruzados: Linux → Windows.
+
+## Ficheros principales
+
+- `install.sh`
+- `scripts/sync_to_github.sh`
+- `scripts/sync_to_gitlab.sh`
+- `verify.sh`
+- `verify_mirror.sh`
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell, según el script.
+- Permisos d’execución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/sc_compils_lin.git
+cd sc_compils_lin
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usu
+
+```bash
+git clone https://github.com/BENDER35/sc_compils_lin.git
+cd sc_compils_lin
+bash install.sh --dry-run     # ver qué haría, sin tocar nada
+bash install.sh --list        # listar toolchains del perfil amplio
+bash install.sh               # instalación completa (pide confirmación)
+bash install.sh --minimal -y  # solo lo esencial, sin preguntar
+```
+
+Usa siempres `--help` pa ver les opciones reales.
+
+## Espeyu automáticu
+
+Sincronización bidireccional GitHub ↔ GitLab con GitHub Actions y GitLab CI. Los tokens guárden(se) como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/sc_compils_lin`
+- GitLab: `BENDER_5000/sc_compils_lin`
+
+Pa forzar una sincronización manual, executa `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Llicencia
+
+Mira el ficheru `LICENSE` del repositoriu.
