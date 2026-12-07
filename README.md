@@ -1,4 +1,9 @@
-# sc_compils_lin
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_compils_lin
+- GitLab: https://gitlab.com/BENDER_5000/sc_compils_lin
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 **Instalador de compiladores cruzados: Linux → Windows.**
 
